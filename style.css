@@ -1,0 +1,26 @@
+.orqa-fon {
+    background: url(./qol.png) no-repeat center/cover;
+    width: 100%;
+    max-width: 500px;
+    /* Kompyuterda ixcham va chiroyli vertikal karta bo'ladi */
+    height: 200vh;
+    margin: 0 auto;
+    /* Blokni roppa-rosa ekranning o'rtasiga tushiradi */
+    position: relative;
+    overflow: hidden;
+}
+.orqa-fon::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.4); /* Rasmni biroz qoraytiradi, shunda oq yozuvlar yaqqol ko'rinadi */
+    backdrop-filter: blur(8px);    /* Siz xohlagan xiralik effekti */
+    z-index: 1;
+}
+.orqa-fon > * {
+    position: relative;
+    z-index: 2;        /* Yozuvlar xiralik ostida qolib ketmasligi uchun */
+    color: #ffffff;    /* Matnlarni oq rangga bo'yash */
+    text-align: center;/* Matnlarni blok ichida o'rtalash */
+    font-family: sans-serif; /* Shriftni biroz yumshatish uchun */
+}
